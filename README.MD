@@ -261,7 +261,7 @@ Shows the spatial layout of visual tokens.
 ```
                 IMAGE                           TEXT
                   │                               │
-     Patches → Visual Encoder → [v1..vN]          │
+     Patches → Visual Encoder → [v1..vN]   Tokens → Text Encoder → [e1..eM]
                   │                               │
                   └───────────────┬───────────────┘
                                   ▼
